@@ -5896,7 +5896,7 @@ const destinos = [
     },
     {
         id: "tikal",
-        nombre: "Tikal, el Llamado del Jaguar: Isla de Flores, Cráter Azul y Río Dulce",
+        nombre: "Tikal, el Llamado del Jaguar: Isla de Flores, Cráter Azul y El Remate",
         region: "Tikal, Petén, Guatemala",
         categoria: "lugares",
         fijado: true, // Aparece primero en Destinos, en el inicio y en las sugerencias
@@ -5907,7 +5907,7 @@ const destinos = [
         imagen: "img/revista/momento6.webp",
         fotoBase: "img/tikal", // Las fotos nuevas se suben como img/tikal1, img/tikal2... y aparecen solas en la galería
 
-        descripcion: "Salimos de noche desde la Ciudad de Guatemala y despertamos en Petén para recorrer Tikal con tiempo, entre templos, plazas y selva. Por la tarde llegamos a la isla de Flores para ver el atardecer sobre el lago y disfrutar la noche a tu manera. El domingo nadamos en las aguas transparentes del Cráter Azul y seguimos hasta Río Dulce antes de regresar a la capital el lunes por la mañana.",
+        descripcion: "Salimos de noche desde la Ciudad de Guatemala y despertamos en Petén para recorrer Tikal con tiempo, entre templos, plazas y selva. Por la tarde llegamos a la isla de Flores para ver el atardecer sobre el lago y disfrutar la noche a tu manera. El domingo nadamos en las aguas transparentes del Cráter Azul y seguimos a la playa de El Remate, a orillas del lago, antes de regresar a la capital el lunes por la mañana.",
 
         // --- REQUISITOS Y NIVEL ---
         condicionSalud: "Condición física básica para caminar varias horas",
@@ -5925,7 +5925,7 @@ const destinos = [
             ["duracion", "4 días y 3 noches", "Salimos el viernes 18 de diciembre por la noche y regresamos el lunes 21 por la mañana."],
             ["traslado", "Bus en todos los traslados", "Dos noches de viaje en bus y una noche en hospedaje."],
             ["dificultad", "Dificultad 4/10", "Caminatas sin prisa por Tikal y tiempo para nadar en el Cráter Azul."],
-            ["guia", "Entrada a Tikal incluida", "La lancha y las demás entradas van por tu cuenta."],
+            ["guia", "Entrada a Tikal incluida", "La lancha y la entrada al Cráter Azul van por tu cuenta."],
             ["pago", "Reserva con el 50%", "El resto lo cancelas antes del viaje."],
             ["turismoresponsable", "Turismo responsable", "Nos llevamos nuestra basura y cuidamos cada lugar que visitamos."]
         ],
@@ -5941,7 +5941,7 @@ const destinos = [
         ],
         incluyeOpcional: [],
         noIncluye: [
-            "Entradas al Cráter Azul y al Castillo de San Felipe",
+            "Entrada al Cráter Azul",
             "Lancha al Cráter Azul",
             "Comidas, excepto el desayuno del domingo",
             "Agua y gastos personales"
@@ -5966,7 +5966,7 @@ const destinos = [
                     "Mira el atardecer sobre el lago Petén Itzá desde la isla de Flores",
                     "Ten la noche libre en Flores para cenar, pasear o salir de fiesta",
                     "Nada en el Cráter Azul, mira los peces y toma fotografías",
-                    "Termina el viaje en Río Dulce, cerca del Castillo de San Felipe"
+                    "Termina el viaje en la playa de El Remate, a orillas del lago Petén Itzá"
                 ]
             },
             {
@@ -5985,7 +5985,6 @@ const destinos = [
                 items: [
                     "Todas las comidas, excepto el desayuno del domingo",
                     "Lancha y entrada al Cráter Azul",
-                    "Entrada al Castillo de San Felipe, si está abierto (referencia: Q25 nacionales, Q75 extranjeros)",
                     "Agua pura, snacks y gastos personales"
                 ]
             },
@@ -6019,7 +6018,7 @@ const destinos = [
                     "El punto exacto de salida se confirma al reservar.",
                     "Los horarios son aproximados: dependen de la carretera, el clima y el ritmo del grupo.",
                     "El domingo salimos muy temprano para aprovechar el Cráter Azul.",
-                    "Llegamos a Río Dulce al final de la tarde, cuando el Castillo de San Felipe normalmente ya cerró; lo veremos por fuera si el tiempo lo permite."
+                    "El almuerzo del sábado, después de Tikal, va por tu cuenta."
                 ]
             }
         ],
@@ -6034,10 +6033,7 @@ const destinos = [
 
         // --- PRECIOS (RESPALDO) --- por persona, según cuántos viajan
         precios: {
-            grupal: { "Ciudad de Guatemala": 1500 },      // 1 persona
-            grupalGrupo: { "Ciudad de Guatemala": 1250 }, // 2 personas
-            grupalMasDesde: 3,                             // desde cuántas personas aplica "grupalMas"
-            grupalMas: { "Ciudad de Guatemala": 1000 }    // 3 personas o más
+            grupal: { "Ciudad de Guatemala": 999 } // precio único por persona
         },
 
         // --- MODALIDADES ---
@@ -6051,10 +6047,7 @@ const destinos = [
                     { fecha: "2026-12-18" }
                 ],
                 precios: {
-                    grupal: { "Ciudad de Guatemala": 1500 },      // 1 persona
-                    grupalGrupo: { "Ciudad de Guatemala": 1250 }, // 2 personas
-                    grupalMasDesde: 3,                             // desde cuántas personas aplica "grupalMas"
-                    grupalMas: { "Ciudad de Guatemala": 1000 }    // 3 personas o más
+                    grupal: { "Ciudad de Guatemala": 999 } // precio único por persona
                 },
                 itinerario: [
                     {
@@ -6070,23 +6063,24 @@ const destinos = [
                         titulo: "Sábado 19 de diciembre · Tikal e isla de Flores",
                         eventos: [
                             { hora: "6:00 am", lugar: "Parada para desayunar", descripcion: "Tiempo para comprar el desayuno, por tu cuenta." },
-                            { hora: "7:30 am – 2:30 pm", tipo: "periodo", lugar: "Parque Nacional Tikal", descripcion: "Entrada incluida. Tiempo para explorar el parque: sus templos, plazas y senderos en la selva. El almuerzo va por tu cuenta." },
-                            { hora: "2:30 pm", lugar: "Salida hacia Flores", descripcion: "Volvemos al bus rumbo a la isla." },
+                            { hora: "7:30 am – 1:30 pm", tipo: "periodo", lugar: "Parque Nacional Tikal", descripcion: "Entrada incluida. Tiempo para explorar el parque: sus templos, plazas y senderos en la selva." },
+                            { hora: "1:30 pm – 3:00 pm", tipo: "periodo", lugar: "Almuerzo", descripcion: "Paramos a almorzar, por tu cuenta, antes de seguir hacia la isla." },
+                            { hora: "3:00 pm", lugar: "Salida hacia Flores", descripcion: "Volvemos al bus rumbo a la isla." },
                             { hora: "4:00 pm – 9:30 pm", tipo: "periodo", lugar: "Isla de Flores", descripcion: "Atardecer sobre el lago Petén Itzá y tiempo libre para cenar, pasear o salir de fiesta." },
                             { hora: "10:00 pm", lugar: "Hospedaje", descripcion: "Nos vamos todos juntos a descansar. La noche está incluida." }
                         ]
                     },
                     {
                         dia: 3,
-                        titulo: "Domingo 20 de diciembre · Cráter Azul y Río Dulce",
+                        titulo: "Domingo 20 de diciembre · Cráter Azul y El Remate",
                         eventos: [
                             { hora: "4:30 am", lugar: "Desayuno incluido", descripcion: "Desayunamos en el hospedaje antes de salir." },
                             { hora: "5:00 am", lugar: "Salida hacia el Cráter Azul", descripcion: "Viajamos en bus hacia Sayaxché." },
                             { hora: "7:30 am", lugar: "Río La Pasión", descripcion: "Llegamos al embarcadero y continuamos en lancha, por tu cuenta." },
                             { hora: "8:30 am – 10:30 am", tipo: "periodo", lugar: "Cráter Azul", descripcion: "Tiempo para nadar, ver los peces y tomar fotografías." },
-                            { hora: "11:15 am – 6:30 pm", tipo: "periodo", lugar: "Viaje a Río Dulce", descripcion: "Trayecto en bus con parada para almorzar, por tu cuenta." },
-                            { hora: "6:30 pm – 11:00 pm", tipo: "periodo", lugar: "Río Dulce", descripcion: "Tiempo libre y cena por tu cuenta. Si el tiempo lo permite, vemos por fuera el Castillo de San Felipe." },
-                            { hora: "11:00 pm", lugar: "Regreso", descripcion: "Salimos de noche hacia la Ciudad de Guatemala." }
+                            { hora: "11:15 am – 1:30 pm", tipo: "periodo", lugar: "Viaje a El Remate", descripcion: "Trayecto en bus hacia la orilla del lago Petén Itzá." },
+                            { hora: "1:30 pm – 6:00 pm", tipo: "periodo", lugar: "Playa El Remate", descripcion: "Tiempo para nadar en el lago, descansar y ver el atardecer. Almuerzo y cena por tu cuenta." },
+                            { hora: "6:30 pm", lugar: "Regreso", descripcion: "Salimos de noche hacia la Ciudad de Guatemala." }
                         ]
                     },
                     {
