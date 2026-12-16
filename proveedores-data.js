@@ -64,7 +64,7 @@ const PROVEEDORES = {
                 idiomas: ['Español', 'Inglés'],
                 etiqueta: 'Se agota fácilmente',           // opcional
                 pagarDespues: true,
-                cancelacion: 'Cancelación gratuita hasta 48 horas antes',
+                cancelacion: '',
                 recogida: true,
                 horas: ['5:00 pm', '5:30 pm'],             // opcional: el cliente elige una hora
                 precioAntes: { individual: 520 },          // opcional: precio tachado (por punto o general)

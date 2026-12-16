@@ -30,7 +30,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         // NUEVO — para el ícono de turismo responsable
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
@@ -385,7 +385,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -678,7 +678,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 72 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -955,7 +955,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -1233,7 +1233,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -1525,7 +1525,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -1775,7 +1775,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -2054,7 +2054,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -2332,7 +2332,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -2610,7 +2610,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -2902,7 +2902,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -3194,7 +3194,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -3489,7 +3489,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -3781,7 +3781,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -4073,7 +4073,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -4365,7 +4365,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -4657,7 +4657,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -4950,7 +4950,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -5224,7 +5224,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -5522,7 +5522,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "El tour se confirma con un mínimo del 50% de la reserva completa.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.", // TODO: ajusta el texto si quieres
 
@@ -5694,7 +5694,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "Reserva con el 50% y el resto lo cancelas días antes del viaje.",
-        cancelacion: "Cancelación gratuita si se cancela con 48 horas de antelación.",
+        cancelacion: "", // Sin cancelación gratuita: no se muestra
 
         responsable: "Bajamos toda nuestra basura, cuidamos el sendero y trabajamos con guías locales.",
 

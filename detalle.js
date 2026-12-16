@@ -246,7 +246,6 @@ document.addEventListener('DOMContentLoaded', () => {
             ['guia', `Guía hasta ${destino.guiaHasta || 'la cumbre'}`, 'Te acompañamos en todo el ascenso y el descenso.'],
             ['idioma', `Guías en ${(destino.guiaIdiomas || []).join(', ') || '—'}`, 'Explicaciones y seguridad en tu idioma.'],
             ['traslado', 'Recogida y traslado incluidos', `Salimos desde ${puntosSalida.join(', ') || 'punto por confirmar'}.`],
-            ['cancelacion', 'Cancelación gratuita', destino.cancelacion || ''],
             ['pago', 'Reserva ahora y paga después', destino.reservaMinima || ''],
             ['turismoresponsable', 'Turismo responsable', destino.responsable || '']
         ];
