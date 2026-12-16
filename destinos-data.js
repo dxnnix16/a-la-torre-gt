@@ -5915,7 +5915,7 @@ const destinos = [
 
         // --- POLÍTICAS ---
         reservaMinima: "Reserva con el 50% y el resto lo cancelas antes del viaje.",
-        cancelacion: "", // Vacío: no se muestra nada sobre cancelación en este tour
+        cancelacion: "El anticipo del 50% no es reembolsable.", // Este tour no tiene cancelación gratuita
         responsable: "Nos llevamos nuestra basura y cuidamos cada lugar que visitamos.",
         servicioRecogida: false,
         descripcionGrupal: "Viaja en bus con el grupo. Incluye entrada a Tikal, hospedaje, un desayuno, imán conmemorativo y fotografías.",
@@ -5926,7 +5926,7 @@ const destinos = [
             ["traslado", "Bus en todos los traslados", "Dos noches de viaje en bus y una noche en hospedaje."],
             ["dificultad", "Dificultad 4/10", "Caminatas sin prisa por Tikal y tiempo para nadar en el Cráter Azul."],
             ["guia", "Entrada a Tikal incluida", "La lancha y la entrada al Cráter Azul van por tu cuenta."],
-            ["pago", "Reserva con el 50%", "El resto lo cancelas antes del viaje."],
+            ["pago", "Reserva con el 50%", "Ese anticipo no es reembolsable. El resto lo cancelas antes del viaje."],
             ["turismoresponsable", "Turismo responsable", "Nos llevamos nuestra basura y cuidamos cada lugar que visitamos."]
         ],
 
